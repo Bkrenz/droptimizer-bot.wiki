@@ -39,7 +39,7 @@ Token to access the WarcraftLogs API. Further documentation [here](https://www.w
 
 ### Blizzard API Tokens
 
-These consist of the Client Token (`BLIZZ_CLIENT`) and the Secret Token (`BLIZZ_SECRET`). These are necessary to access the Blizzard Game Data APIs.
+These consist of the Client Token (`BLIZZ_CLIENT`) and the Secret Token (`BLIZZ_SECRET`). These are necessary to access the Blizzard Game Data APIs, found [here](https://develop.battle.net/documentation/world-of-warcraft/game-data-apis).
 
 ---
 
