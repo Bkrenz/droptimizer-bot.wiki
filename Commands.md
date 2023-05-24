@@ -1,49 +1,45 @@
 # Commands
 A list of Commands supported by the Mist Bot, grouped by category.
 
-All commands are of the form `!mb <command> <parameter list>`.
+All commands are of the form `/droptimizer <subgroup> <command> <parameter list>`.
 
 ---
 
-## General
+## Admin Subgroup
 
-### `help`
+### Command: Register
 
-Usage: `!mb help`
+Usage: `/droptimizer admin register`
 
-Displays a list of commands supported.
+Registers a channel to listen for Droptimizer Reports to be submitted in this Discord.
 
----
+### Command: Reports
 
-## Droptimizer
+Usage: `/droptimizer admin reports <Optional: days>`
 
-### `dropsearch <difficulty> <item/boss> <search string>`
+Creates a list of the latest reports for each Player. 
 
-Usage: `!mb dropsearch mythic item "Whispering Incarnate Icon"
-Usage: `!mb dropsearch mythic boss Eranog
+`<days>` - Optional parameter. Default to 14 Days. Specifies how many days back the report list should look.
 
-Filters Droptimizer Data to display only the searched for Item or Boss. Multiword parameters must be enclosed in parentheses.
-
-Parameters:
-* `difficulty` - The Raid Difficulty to Filter by (Normal, Heroic, Mythic)
-* `item/boss` - Filter by Item or Boss
-* `search string` - The Item or Boss name to filter for
 
 ---
 
-## Recruitment
+## Search Subgroup
 
-### `app <id>`
+### Command: Player Search
 
-Usage: `!mb app 123`
+Usage: `/droptimizer search player <player name> <difficulty>`
 
-Creates a channel for the Recruitment Application, based on the numerical application ID. 
+Retrieves a list of item upgrades for the specified player on the specified difficulty. 
 
-Parameters:
-* `id` - The Application ID
+### Command: Item Search
 
-### `archive`
+Usage: `/droptimizer search item <item name> <difficulty>`
 
-Usage: `!mb archive`
+Retrieves a list of players that would utilize this item as an upgrade, and lists the value of the upgrade for each.
 
-Archives an application, saving comments and discussion. 
+### Command: Items Search
+
+Usage: `/droptimizer search items <name>`
+
+Retrieves a list of items that match the input name. Useful for finding specific item names when dealing with name collisions.
